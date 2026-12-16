@@ -4,6 +4,13 @@
 
 Built for the **Work2Hire Full Stack Technical Assessment**.
 
+## Live Deployment
+
+- **Frontend (Vercel)**: [https://myresumefolio-kappa.vercel.app/](https://myresumefolio-kappa.vercel.app/)
+- **Backend API (Render)**: [https://myresumefolio.onrender.com](https://myresumefolio.onrender.com) (`GET /api/health`)
+
+> *Note: The backend is hosted on Render's free tier, so the first request after 15 minutes of inactivity may take ~30–50 seconds while the instance wakes up.*
+
 ---
 
 ## Implementation Approach & Architectural Decisions
