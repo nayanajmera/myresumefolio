@@ -1,4 +1,14 @@
-const API_BASE_URL = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+const configuredBackendUrl = (
+  import.meta.env.BACKEND_URL ||
+  import.meta.env.VITE_BACKEND_URL ||
+  import.meta.env.VITE_API_URL ||
+  ''
+)
+  .trim()
+  .replace(/\/$/, '');
+
+const API_BASE_URL =
+  configuredBackendUrl || (import.meta.env.DEV ? '' : 'http://localhost:5000');
 
 /**
  * Uploads a PDF File object to POST /api/parse-resume and returns the structured portfolio data.

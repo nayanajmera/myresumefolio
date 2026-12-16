@@ -145,11 +145,13 @@ The React app will start at `http://localhost:5173` (with `/api` automatically p
 
 ## API Configuration & Security
 
-- **Environment Variables (`server/.env.example`)**:
+- **Backend Environment Variables (`server/.env.example`)**:
   - `PORT`: Backend server port (default `5000`).
   - `GEMINI_API_KEY`: Required for live PDF parsing via `@google/genai`. Never commit `.env`.
   - `GEMINI_MODEL`: Gemini model identifier (default `gemini-3.1-flash-lite`).
-  - `CLIENT_URL`: Allowed CORS origin (default `http://localhost:5173`).
+  - `CLIENT_URL`: Allowed CORS origin(s), comma-separated for multiple domains (default `http://localhost:5173`).
+- **Frontend Environment Variables (`client/.env.example`)**:
+  - `BACKEND_URL`: Optional backend URL (e.g., for Vercel deployments). When unset, the frontend automatically falls back to `localhost:5000`.
 - **Rate Limiting**: `POST /api/parse-resume` is limited to **15 requests per 15 minutes per IP**.
 - **Upload Validation**: Rejects non-PDF files, spoofed headers lacking `%PDF-`, empty files, and files over **5 MB**.
 - **Resilient Upstream Error Reporting**: Transient Gemini API capacity spikes (`503` / high-demand errors) and quota limits (`429`) are surfaced with explicit, user-friendly reasons in the UI rather than generic failures. If the Gemini free tier is temporarily experiencing high demand, you can retry shortly or click **"Try with Sample Resume"** to test the full portfolio experience immediately.
