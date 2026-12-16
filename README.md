@@ -59,11 +59,22 @@ myresumefolio/
 │   │   ├── App.jsx
 │   │   ├── index.css
 │   │   └── main.jsx
+│   ├── tests/
+│   │   └── exporter.test.js
+│   ├── .env.example
 │   ├── index.html
 │   ├── package.json
 │   ├── postcss.config.js
 │   ├── tailwind.config.js
 │   └── vite.config.js
+├── docs/
+│   └── screenshots/
+│       ├── portfolio-dark.png
+│       ├── portfolio-light.png
+│       ├── processing-view.png
+│       └── upload-view.png
+├── examples/
+│   └── sample-portfolio.html
 ├── server/                  # Node.js (ESM) + Express API
 │   ├── middleware/
 │   │   ├── errorHandler.js
@@ -95,7 +106,7 @@ myresumefolio/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/nayanajmera/myresumefolio
 cd myresumefolio
 ```
 
@@ -142,7 +153,7 @@ npm install
 npm run dev
 ```
 
-The React app will start at `http://localhost:5173` (with `/api` automatically proxied to `http://localhost:5000` via `vite.config.js`).
+The React app will start at `http://localhost:5173` (with `/api` automatically proxied to `http://localhost:5000` via `vite.config.js`). No `client/.env` file is required for local development — `BACKEND_URL` automatically defaults to `localhost:5000` when unset.
 
 > **Note:** Even without setting a `GEMINI_API_KEY`, you can click **"Try with Sample Resume"** on the upload page to preview the processing flow, generated portfolio, dark/light theme toggle, and static HTML export.
 
@@ -171,9 +182,10 @@ cd server
 npm test
 ```
 
-### Frontend Production Build
+### Frontend Tests & Production Build
 ```bash
 cd client
+npm test
 npm run build
 ```
 
