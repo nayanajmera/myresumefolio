@@ -477,18 +477,18 @@ export default function PortfolioView({ portfolio }) {
               {contact.email && (
                 <a
                   href={`mailto:${contact.email}`}
-                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-colors hover:border-brand-400 hover:text-brand-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500"
+                  className="inline-flex max-w-full items-center gap-2 break-all rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-colors hover:border-brand-400 hover:text-brand-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500"
                 >
-                  <Mail className="h-4 w-4 text-slate-400" />
+                  <Mail className="h-4 w-4 shrink-0 text-slate-400" />
                   {contact.email}
                 </a>
               )}
               {contact.phone && (
                 <a
                   href={`tel:${contact.phone}`}
-                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-colors hover:border-brand-400 hover:text-brand-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500"
+                  className="inline-flex max-w-full items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-colors hover:border-brand-400 hover:text-brand-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500"
                 >
-                  <Phone className="h-4 w-4 text-slate-400" />
+                  <Phone className="h-4 w-4 shrink-0 text-slate-400" />
                   {contact.phone}
                 </a>
               )}
@@ -497,9 +497,9 @@ export default function PortfolioView({ portfolio }) {
                   href={linkedinUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-colors hover:border-brand-400 hover:text-brand-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500"
+                  className="inline-flex max-w-full items-center gap-2 break-all rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-colors hover:border-brand-400 hover:text-brand-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500"
                 >
-                  <Linkedin className="h-4 w-4 text-slate-400" />
+                  <Linkedin className="h-4 w-4 shrink-0 text-slate-400" />
                   {formatDisplayUrl(linkedinUrl)}
                 </a>
               )}
@@ -508,9 +508,9 @@ export default function PortfolioView({ portfolio }) {
                   href={githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-colors hover:border-brand-400 hover:text-brand-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500"
+                  className="inline-flex max-w-full items-center gap-2 break-all rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-colors hover:border-brand-400 hover:text-brand-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500"
                 >
-                  <Github className="h-4 w-4 text-slate-400" />
+                  <Github className="h-4 w-4 shrink-0 text-slate-400" />
                   {formatDisplayUrl(githubUrl)}
                 </a>
               )}
@@ -519,15 +519,15 @@ export default function PortfolioView({ portfolio }) {
                   href={websiteUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-colors hover:border-brand-400 hover:text-brand-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500"
+                  className="inline-flex max-w-full items-center gap-2 break-all rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-colors hover:border-brand-400 hover:text-brand-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-brand-500"
                 >
-                  <Globe className="h-4 w-4 text-slate-400" />
+                  <Globe className="h-4 w-4 shrink-0 text-slate-400" />
                   {formatDisplayUrl(websiteUrl)}
                 </a>
               )}
               {contact.location && (
-                <span className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-100 px-4 py-2.5 text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
-                  <MapPin className="h-4 w-4 text-slate-400" />
+                <span className="inline-flex max-w-full items-center gap-2 rounded-xl border border-slate-200 bg-slate-100 px-4 py-2.5 text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
+                  <MapPin className="h-4 w-4 shrink-0 text-slate-400" />
                   {contact.location}
                 </span>
               )}
