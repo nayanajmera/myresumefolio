@@ -10,17 +10,13 @@ import { errorHandler } from './middleware/errorHandler.js';
 export const createApp = () => {
   const app = express();
 
-  const rawOrigins = process.env.CLIENT_URL?.trim() || 'http://localhost:5173';
-  const allowedOrigins = rawOrigins
-    .split(',')
-    .map((origin) => origin.trim().replace(/\/$/, ''))
-    .filter(Boolean);
+  const allowedOrigin = process.env.CLIENT_URL?.trim() || 'http://localhost:5173';
 
   app.set('trust proxy', 1);
   app.use(helmet());
   app.use(
     cors({
-      origin: allowedOrigins.length === 1 ? allowedOrigins[0] : allowedOrigins,
+      origin: allowedOrigin,
       methods: ['GET', 'POST', 'OPTIONS'],
     })
   );
@@ -36,7 +32,7 @@ export const createApp = () => {
     });
   });
 
-  app.use(errorHandler);
+  app.use(errorHandler);//error handling middleware as it has 4 parameters
 
   return app;
 };
